@@ -18,6 +18,9 @@ import PlayerInterface from "../assets/projects/player_interface.png";
 import BottomImage from "../assets/projects/bottom.png";
 import TopImage from "../assets/projects/top.png";
 import MidImage from "../assets/projects/mid.png";
+import Image1 from "../assets/projects/image1.png";
+import Image2 from "../assets/projects/image2.png";
+import Image3 from "../assets/projects/image3.png";
 
 export interface Project {
   number: string; // e.g. "01"
@@ -51,8 +54,17 @@ export const projects: Project[] = [
     col1Image2: TopImage,
     col2Image: BottomImage,
   },
+  {
+    number: "03",
+    name: "Clinton Portfolio",
+    category: "Client",
+    liveUrl: "https://coach-clinton-portfolio.vercel.app/",
+    col1Image1: Image1,
+    col1Image2: Image2,
+    col2Image: Image3,
+  },
   // {
-  //   number: "03",
+  //   number: "04",
   //   name: "Solaris Digital",
   //   category: "Client",
   //   liveUrl: "#",
@@ -66,7 +78,7 @@ export const projects: Project[] = [
 
   // ── Add your next project here when it's ready ──────────────────────
   // {
-  //   number: '04',
+  //   number: '05',
   //   name: 'Your Project Name',
   //   category: 'Client', // or 'Personal'
   //   liveUrl: 'https://your-live-link.com',
