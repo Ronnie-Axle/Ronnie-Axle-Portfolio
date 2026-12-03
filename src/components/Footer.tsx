@@ -22,7 +22,7 @@ export default function Footer() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/ronnie-mwolozi-3b0a4b1b6"
+            href="https://www.linkedin.com/in/ronnie-mwolozi-3a17b4411"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Linkedin"
