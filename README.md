@@ -1,4 +1,4 @@
-# Ronnie — 3D Creator Portfolio
+# Ronnie —  Portfolio
 
 A single-page portfolio site built with React, TypeScript, Tailwind CSS, and Framer Motion.
 
